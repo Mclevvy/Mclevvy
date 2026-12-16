@@ -35,6 +35,7 @@ Web and mobile developer from the Philippines. I build React, Angular, and Ionic
 ### More projects
 
 - [ITE412_SIA2_Quantum_Project](https://github.com/Mclevvy/ITE412_SIA2_Quantum_Project) - VinoTrack, a real-time monitoring system for small-scale bignay wine production (temperature, brix, pH, and push alerts). System Integration and Architecture 2 course project.
+- [Pasabuy](https://github.com/Mclevvy/Pasabuy) - Expo/React Native app for buy-for-you requests, with Firebase, chat, and a chatbot.
 
 <div align="center">
 
